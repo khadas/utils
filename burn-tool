@@ -19,7 +19,7 @@ error_msg() {
 
 usage() {
 	echo -e "Usage:"
-	echo -e "Burn VIMs image: $0 [-v aml] [-b <VIM1|VIM2|VIM3>] -i <path-to-image>"
+	echo -e "Burn VIMs image: $0 [-v aml] [-b <VIM1|VIM2|VIM3|VIM4|VIM1S|VIM-5>] -i <path-to-image>"
 	echo -e "Burn Edge:       $0 -v rk -i <path-to-image>"
 }
 

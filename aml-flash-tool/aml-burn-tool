@@ -26,7 +26,7 @@ error_msg() {
 
 usage() {
 	echo -e "Usage:"
-	echo -e "emmc:   $0 -b <VIM1|VIM2|VIM3|VIM4|VIM-5> -i <path-to-image> [-n]"
+	echo -e "emmc:   $0 -b <VIM1|VIM2|VIM3|VIM4|VIM1S|VIM-5> -i <path-to-image> [-n]"
 	echo -e "sdcard: $0 -d </dev/sdX> -i <path-to-image>"
 	echo -e "\nOptions:"
 	echo -e "  -n    Do not erase the whole flash chip (default to erase)."
